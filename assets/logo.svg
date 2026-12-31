@@ -1,119 +1,297 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="272" height="86" aria-label="Leaf UI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 86" width="272" height="86" role="img" aria-label="Leaf UI">
   <defs>
-    <linearGradient id="leafBodyGrad" x1="18" x2="72" y1="22" y2="66" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4ade80"/>
-      <stop offset="26%" stop-color="#10b981"/>
+    <!-- Soft Ambient Glows -->
+    <radialGradient id="leafAura" cx="50%" cy="52%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="boltAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Fuller Painted-Style Leaf Gradients -->
+    <linearGradient id="leafBodyGrad" x1="18" y1="22" x2="72" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="26%" stop-color="#10B981"/>
       <stop offset="70%" stop-color="#059669"/>
       <stop offset="100%" stop-color="#047857"/>
     </linearGradient>
-    <linearGradient id="leafRightShadow" x1="46" x2="76" y1="40" y2="66" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#065f46" stop-opacity="0"/>
-      <stop offset="60%" stop-color="#065f46" stop-opacity=".28"/>
-      <stop offset="100%" stop-color="#064e3b" stop-opacity=".52"/>
+
+    <linearGradient id="leafRightShadow" x1="46" y1="40" x2="76" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#065F46" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.52"/>
     </linearGradient>
-    <linearGradient id="leafRimGlow" x1="18" x2="70" y1="52" y2="12" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#86efac" stop-opacity=".72"/>
-      <stop offset="55%" stop-color="#6ee7b7" stop-opacity=".4"/>
-      <stop offset="100%" stop-color="#a7f3d0" stop-opacity=".08"/>
+
+    <linearGradient id="leafRimGlow" x1="18" y1="52" x2="70" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.08"/>
     </linearGradient>
-    <linearGradient id="stemGrad" x1="14" x2="40" y1="76" y2="46" gradientUnits="userSpaceOnUse">
+
+    <!-- Organic Blended Stem Gradients -->
+    <linearGradient id="stemGrad" x1="14" y1="76" x2="40" y2="46" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#047857"/>
       <stop offset="50%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <linearGradient id="stemHighlight" x1="16" x2="39" y1="72" y2="47" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6ee7b7" stop-opacity=".75"/>
-      <stop offset="55%" stop-color="#d1fae5" stop-opacity=".9"/>
-      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0"/>
+
+    <linearGradient id="stemHighlight" x1="16" y1="72" x2="39" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#D1FAE5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="boltOuterGrad" x1="26" x2="62" y1="78" y2="9" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ea580c"/>
-      <stop offset="28%" stop-color="#f59e0b"/>
-      <stop offset="70%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#fde047"/>
+
+    <!-- Rich 3D Golden Lightning Bolt Gradients -->
+    <linearGradient id="boltOuterGrad" x1="26" y1="78" x2="62" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="28%" stop-color="#F59E0B"/>
+      <stop offset="70%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FDE047"/>
     </linearGradient>
-    <linearGradient id="boltInnerGrad" x1="32" x2="58" y1="69" y2="17" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="42%" stop-color="#facc15"/>
-      <stop offset="85%" stop-color="#fef08a"/>
-      <stop offset="100%" stop-color="#fef9c3"/>
+
+    <linearGradient id="boltInnerGrad" x1="32" y1="69" x2="58" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="42%" stop-color="#FACC15"/>
+      <stop offset="85%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FEF9C3"/>
     </linearGradient>
-    <linearGradient id="boltSpineGrad" x1="36" x2="55" y1="62" y2="22" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fef08a" stop-opacity=".75"/>
-      <stop offset="50%" stop-color="#fffbeb" stop-opacity=".95"/>
-      <stop offset="100%" stop-color="#fef9c3" stop-opacity=".8"/>
+
+    <linearGradient id="boltSpineGrad" x1="36" y1="62" x2="55" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#FFFBEB" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FEF9C3" stop-opacity="0.8"/>
     </linearGradient>
-    <linearGradient id="miniBoltGrad" x1="0%" x2="100%" y1="100%" y2="0%">
-      <stop offset="0%" stop-color="#ea580c"/>
-      <stop offset="45%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#fde047"/>
+
+    <linearGradient id="miniBoltGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE047"/>
     </linearGradient>
-    <linearGradient id="leafTextGrad" x1="94" x2="206" y1="60" y2="22" gradientUnits="userSpaceOnUse">
+
+    <!-- Wordmark Gradient -->
+    <linearGradient id="leafTextGrad" x1="94" y1="60" x2="206" y2="22" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#047857"/>
       <stop offset="60%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <filter id="mainBoltGlow" width="190%" height="190%" x="-45%" y="-45%">
-      <feDropShadow dx="0" dy="1.8" flood-color="#f59e0b" flood-opacity=".58" stdDeviation="3"/>
+
+    <!-- High-Visibility Sheen Gradient -->
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="mainBoltGlow" x="-45%" y="-45%" width="190%" height="190%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="3" flood-color="#F59E0B" flood-opacity="0.62"/>
     </filter>
-    <filter id="miniGlow" width="240%" height="240%" x="-70%" y="-70%">
-      <feDropShadow dx="0" dy=".8" flood-color="#f59e0b" flood-opacity=".75" stdDeviation="2.2"/>
+
+    <filter id="miniGlow" x="-70%" y="-70%" width="240%" height="240%">
+      <feDropShadow dx="0" dy="0.8" stdDeviation="2.2" flood-color="#F59E0B" flood-opacity="0.8"/>
     </filter>
-    <filter id="softBlur" width="200%" height="200%" x="-50%" y="-50%">
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="1.8"/>
     </filter>
-    <radialGradient id="leafAura" cx="50%" cy="52%" r="50%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity=".24"/>
-      <stop offset="70%" stop-color="#10b981" stop-opacity=".06"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="boltAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fde047" stop-opacity=".5"/>
-      <stop offset="55%" stop-color="#f59e0b" stop-opacity=".16"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-    </radialGradient>
+
+    <!-- Clip Path for Leaf Sheen -->
     <clipPath id="leafClip">
-      <path d="M21 59c-6-15 0-34 19-39 14-3 27-4 36-10 3 16 0 40-14 53-11 10-27 10-37 3-2-2-3-4-4-7"/>
+      <path d="M 21 59 C 15 44, 21 25, 40 20 C 54 17, 67 16, 76 10 C 79 26, 76 50, 62 63 C 51 73, 35 73, 25 66 C 23 64, 22 62, 21 59 Z"/>
+    </clipPath>
+
+    <!-- Clip Path for Synced Wordmark Sheen -->
+    <clipPath id="wordmarkClip">
+      <text x="95" y="59" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">
+        <tspan>Leaf</tspan><tspan dx="7">UI</tspan>
+      </text>
     </clipPath>
   </defs>
-  <style>
-    @keyframes gentleFloat{0%,to{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-1.8px) rotate(1.1deg)}}@keyframes sheenSweep{0%,56%{transform:translateX(-82px) skewX(-24deg);opacity:0}68%{opacity:.3}88%,to{transform:translateX(94px) skewX(-24deg);opacity:0}}@keyframes boltSurge{0%,68%,to{transform:scale(1)}76%{transform:scale(1.055)}82%{transform:scale(.985)}88%{transform:scale(1.025)}}@keyframes spineFlash{0%,68%,to{opacity:.82}76%,88%{opacity:1}82%{opacity:.72}}@keyframes miniPulseA{0%,to{transform:translateY(0) scale(.95);opacity:.88}50%{transform:translateY(-2px) scale(1.08);opacity:1}}@keyframes miniPulseB{0%,to{transform:translateY(0) scale(.95);opacity:.88}50%{transform:translateY(2px) scale(1.08);opacity:1}}@keyframes zapFlash{0%,52%,to{opacity:.25;stroke-dashoffset:18}60%{opacity:.95;stroke-dashoffset:0}70%{opacity:.4;stroke-dashoffset:0}76%{opacity:1;stroke-dashoffset:0}88%{opacity:.15;stroke-dashoffset:-12}}@keyframes dotTwinkle{0%,to{opacity:.4}50%{opacity:1}}.dot-b{animation:dotTwinkle 2.9s ease-in-out .9s infinite}@media (prefers-reduced-motion:reduce){.dot-b{animation:none}}
-  </style>
+
+  <style><![CDATA[
+    .bolt-aura {
+      transform-origin: 46px 43px;
+      animation: auraFlare 2.8s ease-in-out infinite;
+    }
+    .icon-float {
+      transform-origin: 46px 45px;
+      animation: livelyFloat 2.8s ease-in-out infinite;
+    }
+    .sheen {
+      animation: leafSweep 2.8s ease-in-out infinite;
+    }
+    .text-sheen {
+      animation: textSweep 2.8s ease-in-out infinite;
+    }
+    .bolt-surge {
+      transform-origin: 45px 43px;
+      animation: boltZapPop 2.8s ease-in-out infinite;
+    }
+    .bolt-flash {
+      animation: boltWhiteFlash 2.8s ease-in-out infinite;
+    }
+    .mini-bolt-1 {
+      transform-origin: 21px 23px;
+      animation: miniPopA 2.8s ease-in-out infinite;
+    }
+    .mini-bolt-2 {
+      transform-origin: 69px 63px;
+      animation: miniPopB 2.8s ease-in-out infinite;
+    }
+    .crack-1, .crack-2 {
+      animation: crackZap 2.8s ease-in-out infinite;
+    }
+    .dot-a {
+      animation: dotBlink 1.8s ease-in-out infinite;
+    }
+    .dot-b {
+      animation: dotBlink 2.2s ease-in-out 0.6s infinite;
+    }
+    .dot-c {
+      animation: dotBlink 2s ease-in-out 1.1s infinite;
+    }
+
+    /* Noticeable bob & rock calibrated for ~30px mobile headers */
+    @keyframes livelyFloat {
+      0%, 100% { transform: translateY(2px) rotate(-4.5deg); }
+      50% { transform: translateY(-3.5px) rotate(4.5deg); }
+    }
+
+    /* Golden energy pulse behind the bolt */
+    @keyframes auraFlare {
+      0%, 15%, 100% { transform: scale(0.8); opacity: 0.35; }
+      24% { transform: scale(1.45); opacity: 1; }
+      31% { transform: scale(0.95); opacity: 0.45; }
+      38% { transform: scale(1.35); opacity: 0.95; }
+      52% { transform: scale(0.85); opacity: 0.35; }
+    }
+
+    /* Bold lightning double-pop */
+    @keyframes boltZapPop {
+      0%, 15%, 100% { transform: scale(1); }
+      24% { transform: scale(1.18); }
+      31% { transform: scale(0.95); }
+      38% { transform: scale(1.13); }
+      50% { transform: scale(1); }
+    }
+
+    /* Crisp white-hot electric flash over the bolt */
+    @keyframes boltWhiteFlash {
+      0%, 17%, 100% { opacity: 0; }
+      24% { opacity: 0.95; }
+      30% { opacity: 0.1; }
+      37% { opacity: 0.85; }
+      48% { opacity: 0; }
+    }
+
+    /* Mini bolts fire outward & pop during the zap */
+    @keyframes miniPopA {
+      0%, 100% { transform: translate(0px, 1px) scale(0.65); opacity: 0.25; }
+      26% { transform: translate(-3px, -4px) scale(1.35); opacity: 1; }
+      46% { transform: translate(-1px, -1px) scale(0.9); opacity: 0.65; }
+    }
+
+    @keyframes miniPopB {
+      0%, 100% { transform: translate(0px, -1px) scale(0.65); opacity: 0.25; }
+      32% { transform: translate(3px, 4px) scale(1.35); opacity: 1; }
+      52% { transform: translate(1px, 1px) scale(0.9); opacity: 0.65; }
+    }
+
+    @keyframes crackZap {
+      0%, 18%, 100% { opacity: 0.15; }
+      25%, 38% { opacity: 1; }
+      50% { opacity: 0.15; }
+    }
+
+    /* Glossy sheen sweeps across leaf... */
+    @keyframes leafSweep {
+      0%, 28% { transform: translateX(-40px) skewX(-22deg); opacity: 0; }
+      38% { opacity: 1; }
+      56%, 100% { transform: translateX(105px) skewX(-22deg); opacity: 0; }
+    }
+
+    /* ...and seamlessly continues across "Leaf UI" */
+    @keyframes textSweep {
+      0%, 44% { transform: translateX(70px) skewX(-22deg); opacity: 0; }
+      54% { opacity: 0.95; }
+      82%, 100% { transform: translateX(280px) skewX(-22deg); opacity: 0; }
+    }
+
+    @keyframes dotBlink {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+  ]]></style>
+
+  <!-- Soft Ambient Auras -->
   <circle cx="47" cy="45" r="37" fill="url(#leafAura)"/>
-  <circle cx="46" cy="43" r="24" fill="url(#boltAura)"/>
-  <path fill="none" stroke="#fde68a" stroke-linecap="round" stroke-width="1.15" d="M13 43q0-10 4-17" opacity=".55"/>
-  <path fill="none" stroke="#a7f3d0" stroke-linecap="round" stroke-width="1.15" d="M71 67q6-8 7-17" opacity=".5"/>
-  <g style="transform-origin:46px 45px;animation:gentleFloat 4.2s ease-in-out infinite">
-    <path fill="url(#leafBodyGrad)" d="M21 59c-6-15 0-34 19-39 14-3 27-4 36-10 3 16 0 40-14 53-11 10-27 10-37 3-2-2-3-4-4-7"/>
+  <circle class="bolt-aura" cx="46" cy="43" r="24" fill="url(#boltAura)"/>
+
+  <!-- Subtle Energy Arcs -->
+  <path d="M 13 43 Q 13 33 17 26" fill="none" stroke="#FDE68A" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 71 67 Q 77 59 78 50" fill="none" stroke="#A7F3D0" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Main Animated Icon Group -->
+  <g class="icon-float">
+    <!-- Fuller Teardrop Leaf Body -->
+    <path d="M 21 59 C 15 44, 21 25, 40 20 C 54 17, 67 16, 76 10 C 79 26, 76 50, 62 63 C 51 73, 35 73, 25 66 C 23 64, 22 62, 21 59 Z" fill="url(#leafBodyGrad)"/>
+
+    <!-- Clipped Leaf Shading, Veins, Cast Shadows & Sheen -->
     <g clip-path="url(#leafClip)">
-      <path fill="url(#leafRightShadow)" d="M76 10c4 18 1 42-14 55-12 10-28 9-38 1 20-2 39-14 52-56"/>
-      <path fill="none" stroke="url(#leafRimGlow)" stroke-linecap="round" stroke-width="3.4" d="M20 57c-4-14 3-31 20-36 13-3 25-4 34-9" filter="url(#softBlur)"/>
-      <path fill="none" stroke="#065f46" stroke-linecap="round" stroke-width="2.1" d="M43 44q14-13 29-29" opacity=".32"/>
-      <path fill="none" stroke="#6ee7b7" stroke-linecap="round" stroke-width="1.35" d="M43 43q14-13 29-29" opacity=".72"/>
-      <path fill="none" stroke="#a7f3d0" stroke-linecap="round" stroke-width="1.1" d="M55 32q8-1 16-5M50 38q8 0 17-2m-43 8q5-11 14-18" opacity=".45"/>
-      <path fill="#064e3b" d="M21 63c5-7 11-12 20-16l1 5c-8 5-15 11-18 16Z" filter="url(#softBlur)" opacity=".42"/>
-      <path fill="#064e3b" d="M63 11 28 48l16 1.5L28 78l38-36.5L49.5 40Z" filter="url(#softBlur)" opacity=".34"/>
-      <path fill="#fff" d="M15 6h18v72H15z" style="animation:sheenSweep 4.4s ease-in-out infinite"/>
+      <path d="M 76 10 C 80 28, 77 52, 62 65 C 50 75, 34 74, 24 66 C 44 64, 63 52, 76 10 Z" fill="url(#leafRightShadow)"/>
+      <path d="M 20 57 C 16 43, 23 26, 40 21 C 53 18, 65 17, 74 12" fill="none" stroke="url(#leafRimGlow)" stroke-width="3.4" stroke-linecap="round" filter="url(#softBlur)"/>
+      <path d="M 43 44 Q 57 31 72 15" fill="none" stroke="#065F46" stroke-width="2.1" stroke-linecap="round" opacity="0.32"/>
+      <path d="M 43 43 Q 57 30 72 14" fill="none" stroke="#6EE7B7" stroke-width="1.35" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 55 32 Q 63 31 71 27 M 50 38 Q 58 38 67 36 M 24 44 Q 29 33 38 26" fill="none" stroke="#A7F3D0" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+      <path d="M 21 63 C 26 56, 32 51, 41 47 L 42 52 C 34 57, 27 63, 24 68 Z" fill="#064E3B" opacity="0.42" filter="url(#softBlur)"/>
+      <path d="M 63 11 L 28 48 L 44 49.5 L 28 78 L 66 41.5 L 49.5 40 Z" fill="#064E3B" opacity="0.34" filter="url(#softBlur)"/>
+
+      <!-- High-Contrast Glossy Sheen -->
+      <rect class="sheen" x="0" y="6" width="26" height="72" fill="url(#sheenGrad)"/>
     </g>
-    <path fill="url(#stemGrad)" d="M14.5 72.5C19 62 26.5 53 39 45c1.5 1 2 3 .5 4.5-11 8-17.5 16.5-21 26-1 1.7-3.3 1.3-4-.7-.5-1-.4-1.7 0-2.3"/>
-    <path fill="none" stroke="url(#stemHighlight)" stroke-linecap="round" stroke-width="2.2" d="M16.8 72.2c4.7-9.7 11.2-17.7 21.7-24.7"/>
-    <path fill="none" stroke="#fef08a" stroke-linecap="round" stroke-linejoin="round" d="m28 24 3.5 4.5-1.5 3 3 3m-1.5-6 4 1.3" filter="url(#miniGlow)" style="stroke-dasharray:18;animation:zapFlash 2.6s ease-in-out infinite"/>
-    <path fill="none" stroke="#fef08a" stroke-linecap="round" stroke-linejoin="round" d="m52 57 4 3.2 3.2-.8 2.3 4.6-3.5 3.5" filter="url(#miniGlow)" style="stroke-dasharray:22;animation:zapFlash 3.1s ease-in-out 1.1s infinite"/>
-    <g filter="url(#mainBoltGlow)" style="transform-origin:45px 43px;animation:boltSurge 3s ease-in-out infinite">
-      <path fill="url(#boltOuterGrad)" d="M62 9 27 46l16 1.5L26 78l38-38.5L47.5 38Z"/>
-      <path fill="url(#boltInnerGrad)" d="M58 17 33 43.5l14 1.3L32 69l26-27-14-1.2Z"/>
-      <path fill="none" stroke="url(#boltSpineGrad)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M55 22 38 42.5l11 1L36 62" style="animation:spineFlash 3s ease-in-out infinite"/>
+
+    <!-- Thick Rounded Organic Stem -->
+    <path d="M 14.5 72.5 C 19 62, 26.5 53, 39 45 C 40.5 46, 41 48, 39.5 49.5 C 28.5 57.5, 22 66, 18.5 75.5 C 17.5 77.2, 15.2 76.8, 14.5 74.8 C 14 73.8, 14.1 73.1, 14.5 72.5 Z" fill="url(#stemGrad)"/>
+    <path d="M 16.8 72.2 C 21.5 62.5, 28 54.5, 38.5 47.5" fill="none" stroke="url(#stemHighlight)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Flashing Electric Crackle Arcs -->
+    <path class="crack-1" d="M 28 24 L 31.5 28.5 L 30 31.5 L 33 34.5 M 31.5 28.5 L 35.5 29.8" fill="none" stroke="#FFFBEB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#miniGlow)"/>
+    <path class="crack-2" d="M 52 57 L 56 60.2 L 59.2 59.4 L 61.5 64 L 58 67.5" fill="none" stroke="#FFFBEB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#miniGlow)"/>
+
+    <!-- Chunky 3D Beveled Golden Lightning Bolt + Electric Flash Layer -->
+    <g class="bolt-surge" filter="url(#mainBoltGlow)">
+      <path d="M 62 9 L 27 46 L 43 47.5 L 26 78 L 64 39.5 L 47.5 38 Z" fill="url(#boltOuterGrad)"/>
+      <path d="M 58 17 L 33 43.5 L 47 44.8 L 32 69 L 58 42 L 44 40.8 Z" fill="url(#boltInnerGrad)"/>
+      <path d="M 55 22 L 38 42.5 L 49 43.5 L 36 62" fill="none" stroke="url(#boltSpineGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Double-Zap White-Gold Flash Overlay -->
+      <path class="bolt-flash" d="M 62 9 L 27 46 L 43 47.5 L 26 78 L 64 39.5 L 47.5 38 Z" fill="#FFFBEB"/>
     </g>
-    <g filter="url(#miniGlow)" style="transform-origin:21px 23px;animation:miniPulseA 2.8s ease-in-out infinite">
-      <path fill="url(#miniBoltGrad)" d="M24.5 16 17 24l4.3.3L18 32l8-9.2-4.3-.3Z"/>
+
+    <!-- Popping Mini Floating Lightning Bolts -->
+    <g class="mini-bolt-1" filter="url(#miniGlow)">
+      <path d="M 24.5 16 L 17 24 L 21.3 24.3 L 18 32 L 26 22.8 L 21.7 22.5 Z" fill="url(#miniBoltGrad)"/>
     </g>
-    <g filter="url(#miniGlow)" style="transform-origin:69px 63px;animation:miniPulseB 3.2s ease-in-out .7s infinite">
-      <path fill="url(#miniBoltGrad)" d="m71.5 55.5-7.5 8 4.3.3-3.3 7.7 8-9.2-4.3-.3Z"/>
+    <g class="mini-bolt-2" filter="url(#miniGlow)">
+      <path d="M 71.5 55.5 L 64 63.5 L 68.3 63.8 L 65 71.5 L 73 62.3 L 68.7 62 Z" fill="url(#miniBoltGrad)"/>
     </g>
   </g>
-  <circle cx="11.5" cy="48" r="1.8" fill="#34d399" style="animation:dotTwinkle 2.4s ease-in-out infinite"/>
-  <circle cx="43" cy="14" r="1.3" fill="#6ee7b7" class="dot-b"/>
-  <circle cx="79.5" cy="44" r="1.9" fill="#34d399" style="animation:dotTwinkle 2.6s ease-in-out 1.5s infinite"/>
-  <circle cx="45" cy="75" r="1.3" fill="#5eead4" class="dot-b"/>
-  <text x="95" y="59" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">     <tspan fill="url(#leafTextGrad)">Leaf</tspan><tspan fill="#0f172a" dx="7">UI</tspan>   </text>
+
+  <!-- Glowing Mint Energy Dots -->
+  <circle class="dot-a" cx="11.5" cy="48" r="1.8" fill="#34D399"/>
+  <circle class="dot-b" cx="43" cy="14" r="1.3" fill="#6EE7B7"/>
+  <circle class="dot-c" cx="79.5" cy="44" r="1.9" fill="#34D399"/>
+  <circle class="dot-b" cx="45" cy="75" r="1.3" fill="#5EEAD4"/>
+
+  <!-- Bold Wordmark + Synced Glossy Shine -->
+  <text x="95" y="59" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="url(#leafTextGrad)">Leaf</tspan><tspan fill="#0F172A" dx="7">UI</tspan>
+  </text>
+  <g clip-path="url(#wordmarkClip)">
+    <rect class="text-sheen" x="0" y="14" width="32" height="54" fill="url(#sheenGrad)"/>
+  </g>
 </svg>
